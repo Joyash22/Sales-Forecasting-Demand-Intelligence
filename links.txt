@@ -1,0 +1,2 @@
+The live link deployed on Streamlit Community Cloud is -  https://sales-forecasting-demand-intelligence-f74prrhaaqruycrhkfclob.streamlit.app/
+
